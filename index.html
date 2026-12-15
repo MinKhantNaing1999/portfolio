@@ -6,7 +6,7 @@
   <title>Min Khant Naing — AI / Data Engineer</title>
   <meta name="description" content="Min Khant Naing — Data Engineer in Bangkok building ETL pipelines, data warehouses, lakehouses, dashboards and RAG AI systems.">
   <meta property="og:title" content="Min Khant Naing — AI / Data Engineer">
-  <meta property="og:description" content="Data pipelines, warehouses, dashboards and RAG AI systems for enterprise and public-sector clients.">
+  <meta property="og:description" content="Data pipelines, warehouses, dashboards, RAG AI systems and data platform for enterprise and public-sector clients.">
   <meta property="og:type" content="website">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%2314b8a6'/><text x='50%25' y='56%25' text-anchor='middle' font-family='monospace' font-size='28' font-weight='700' fill='%230b1220'>MK</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -45,7 +45,7 @@
         <div class="hero-copy reveal">
           <p class="eyebrow"><span class="dot"></span> Open to Data Engineering roles</p>
           <h1>Building reliable data pipelines <span class="accent">from source to insight.</span></h1>
-          <p class="lead">I'm <strong>Min Khant Naing</strong>, an AI / Data Engineer in Bangkok. I design ETL workflows, data warehouses and lakehouses, dashboards, and RAG AI systems for enterprise and public-sector clients.</p>
+          <p class="lead">I'm <strong>Min Khant Naing</strong>, Data Engineer in Bangkok. I design ETL workflows, data warehouses and lakehouses, dashboards, and RAG AI systems for enterprise and public-sector clients.</p>
           <div class="cta">
             <a href="#projects" class="btn btn-primary">View projects</a>
             <a href="assets/Min_Khant_Naing_CV.pdf" class="btn btn-ghost" download>Download CV</a>
@@ -67,7 +67,7 @@
             </div>
           </div>
           <div class="float-chip chip-a"><span class="ok">●</span> Pipelines running</div>
-          <div class="float-chip chip-b">Kestra · Airflow · SQL</div>
+          <div class="float-chip chip-b">Kafka · Airflow · SQL</div>
         </div>
       </div>
 
@@ -102,7 +102,7 @@
         </div>
         <div class="reveal about-text">
           <p>I build end-to-end data solutions on enterprise projects: data integration, migration, modelling and ETL workflow orchestration. My work turns scattered operational data into clean, trustworthy datasets and dashboards that teams use for reporting and decisions.</p>
-          <p>My background in software engineering and computer-vision research means I'm equally comfortable building ML models, forecasting systems and retrieval-augmented AI agents on top of the data platforms I build.</p>
+          <p>My background in software engineering and data engineering professional experiences means I'm equally comfortable building data models, forecasting systems and retrieval-augmented AI agents on top of the data platforms I build.</p>
           <div class="chips">
             <span>Data integration</span><span>Data migration</span><span>Data modelling</span><span>ETL orchestration</span><span>Dashboards &amp; reporting</span><span>RAG / LLM systems</span>
           </div>
@@ -184,38 +184,31 @@
           </article>
 
           <article class="project reveal" data-cat="de">
-            <div class="p-top"><span class="tag">Data Engineering</span></div>
-            <h3>Orchestrated Ingestion Pipelines</h3>
-            <p>Scheduled ETL flows that pull from operational databases and APIs, transform the data and load it into analytics stores, with logging and monitoring built in.</p>
-            <div class="stack"><span>Kestra</span><span>Airflow</span><span>PostgreSQL</span><span>Python</span></div>
+            <div class="p-top"><span class="tag">Streaming &amp; Batch · Energy</span></div>
+            <h3>Multi-Source Energy Data Ingestion</h3>
+            <p>built ingestion pipelines that bring together meter readings, weather, GIS and SCADA data, combining Kafka streaming with Airflow-orchestrated batch loads into the analytics platform.</p>
+            <div class="stack"><span>Apache Kafka</span><span>Airflow</span><span>Python</span><span>PostgreSQL</span><span>SCADA</span><span>GIS</span></div>
           </article>
 
           <article class="project reveal" data-cat="de bi">
             <div class="p-top"><span class="tag">Warehouse · Utility</span></div>
             <h3>Water-Quality KPI Data Warehouse</h3>
-            <p>For a metropolitan water utility: KPI data dictionary, star-schema model and ETL for a compliance-rate KPI. Also fixed and redesigned Power BI dashboards across HR and budget reporting.</p>
+            <p>fixed and redesigned Power BI dashboards across HR and budget reporting.</p>
             <div class="stack"><span>Star schema</span><span>KNIME</span><span>Power BI</span><span>SQL</span></div>
           </article>
 
-          <article class="project reveal" data-cat="de ai">
-            <div class="p-top"><span class="tag">Data Quality · Energy</span></div>
-            <h3>Energy Re-Forecast Data Quality</h3>
-            <p>For a national electricity utility: data-quality analysis and unit testing on meter-inference data in the forecasting warehouse, so downstream forecasts run on validated inputs.</p>
-            <div class="stack"><span>PostgreSQL</span><span>Python</span><span>Data testing</span></div>
+          <article class="project reveal" data-cat="de bi">
+            <div class="p-top"><span class="tag">End-to-End · Agriculture</span></div>
+            <h3>Rubber Industry Data Platform</h3>
+            <p>built ingestion pipelines, designed the analytical data model and delivered dashboards on top of it, turning raw operational data into ready-to-use reporting.</p>
+            <div class="stack"><span>Python</span><span>PostgreSQL</span><span>SQL</span><span>Data modelling</span><span>Superset</span></div>
           </article>
 
-          <article class="project reveal" data-cat="de">
-            <div class="p-top"><span class="tag">Migration · Telecom</span></div>
-            <h3>Regulatory Records Migration</h3>
-            <p>For a telecom regulator: cleaned, merged and migrated legacy records into a normalised PostgreSQL schema while keeping data consistent end to end.</p>
-            <div class="stack"><span>PostgreSQL</span><span>SQL</span><span>Python</span><span>DBeaver</span></div>
-          </article>
-
-          <article class="project reveal" data-cat="ai">
-            <div class="p-top"><span class="tag">Forecasting</span></div>
-            <h3>Commodity Price Forecasting</h3>
-            <p>A hybrid forecasting approach that combines naive baselines with LightGBM to predict agricultural commodity prices, evaluated against baseline error.</p>
-            <div class="stack"><span>Python</span><span>LightGBM</span><span>Pandas</span><span>Scikit-learn</span></div>
+          <article class="project reveal" data-cat="bi">
+            <div class="p-top"><span class="tag">Embedded BI · Public Safety</span></div>
+            <h3>Road Accident Analytics Dashboard</h3>
+            <p>built dashboards on a road-accident data model and embedded them into the agency's web system, so users can explore accident trends without leaving the application.</p>
+            <div class="stack"><span>SQL</span><span>Data modelling</span><span>Superset</span><span>Embedded dashboards</span></div>
           </article>
 
           <article class="project reveal" data-cat="ai">
